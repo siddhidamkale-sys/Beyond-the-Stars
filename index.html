@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond the Stars</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Stars -->
+    <div class="stars">
+        <span class="star s1"></span>
+        <span class="star s2"></span>
+        <span class="star s3"></span>
+        <span class="star s4"></span>
+        <span class="star s5"></span>
+        <span class="star s6"></span>
+        <span class="star s7"></span>
+        <span class="star s8"></span>
+        <span class="star s9"></span>
+        <span class="star s10"></span>
+    </div>
+
+    <!-- Shooting Star -->
+    <div class="shooting-star"></div>
+<div class="sparkles">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="astronaut">👨‍🚀</div>
+
+        <h1>✨ Beyond the Stars ✨</h1>
+
+        <h3>An Interactive Space Exhibition</h3>
+
+        <p>
+            Embark on a cosmic journey through the universe.
+            Meet every planet, discover amazing space facts,
+            and become a part of our exciting mission.
+        </p>
+
+        <button id="startBtn">🚀 Start Journey</button>
+
+    </section>
+
+    <!-- ================= PLANETS ================= -->
+
+    <section class="planets" id="planets">
+
+        <h2>🪐 Meet the Planets</h2>
+
+        <p class="planet-text">
+            Every planet has a unique personality.
+            Hover over them and let them introduce themselves!
+        </p>
+
+        <div class="planet-container">
+
+            <div class="planet-card">
+                <div class="planet">⚪</div>
+                <h3>Mercury</h3>
+                <p>"Hi! I'm Mercury, the smallest planet and the closest to the Sun."</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🟡</div>
+                <h3>Venus</h3>
+                <p>"Hello! I'm Venus, the hottest planet because of my thick atmosphere."</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🌍</div>
+                <h3>Earth</h3>
+                <p>"Hi! I'm Earth, the only known planet with life. Welcome to my home!"</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🔴</div>
+                <h3>Mars</h3>
+                <p>"Hey! I'm Mars, the famous Red Planet. Humans may visit me someday!"</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🟠</div>
+                <h3>Jupiter</h3>
+                <p>"Greetings! I'm Jupiter, the biggest planet in our solar system."</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🪐</div>
+                <h3>Saturn</h3>
+                <p>"Hello! I'm Saturn, known for my beautiful rings."</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🔹</div>
+                <h3>Uranus</h3>
+                <p>"Hi! I'm Uranus. I rotate on my side, making me very unique."</p>
+            </div>
+
+            <div class="planet-card">
+                <div class="planet">🔵</div>
+                <h3>Neptune</h3>
+                <p>"Welcome! I'm Neptune, the farthest planet from the Sun with powerful winds."</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FACTS ================= -->
+
+    <section class="facts">
+
+        <h2>🌌 Amazing Space Facts</h2>
+
+        <p class="fact-text">
+            Space is full of mysteries. Here are some interesting facts that make our universe so fascinating.
+        </p>
+
+        <div class="fact-container">
+
+            <div class="fact-card">
+                <h3>⭐ Stars</h3>
+                <p>Many stars in our galaxy are much bigger than our Sun.</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>🚀 Space</h3>
+                <p>Space is completely silent because sound cannot travel without air.</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>🌙 Moon</h3>
+                <p>The Moon always shows the same side to Earth.</p>
+            </div>
+
+            <div class="fact-card">
+                <h3>☄️ Meteors</h3>
+                <p>Shooting stars are actually tiny meteors burning in Earth's atmosphere.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MISSION ================= -->
+
+    <section class="mission">
+
+        <h2>🚀 Join the Mission</h2>
+
+        <p>
+            Ready to explore the universe?
+            Register below and become part of our space adventure.
+        </p>
+
+        <form id="missionForm">
+
+            <input
+                type="text"
+                placeholder="Astronaut Name"
+                required>
+
+            <input
+                type="email"
+                placeholder="Email Address"
+                required>
+
+            <select required>
+
+                <option value="">Choose Your Favorite Planet</option>
+
+                <option>⚪ Mercury</option>
+                <option>🟡 Venus</option>
+                <option>🌍 Earth</option>
+                <option>🔴 Mars</option>
+                <option>🟠 Jupiter</option>
+                <option>🪐 Saturn</option>
+                <option>🔹 Uranus</option>
+                <option>🔵 Neptune</option>
+
+            </select>
+
+            <button type="submit">
+                🚀 Launch My Journey
+            </button>
+
+        </form>
+
+        <p id="successMessage"></p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>✨ Beyond the Stars ✨</h2>
+
+        <p>
+            "Keep looking up, the universe is waiting for you."
+        </p>
+
+       
+        <p class="footer-small">
+            © 2026 Beyond the Stars
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

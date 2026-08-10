@@ -1,0 +1,1085 @@
+/* =====================================
+   RESET
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+/* =====================================
+   BODY
+===================================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(
+        to bottom,
+        #020617,
+        #07142d,
+        #0d1b3d,
+        #111827
+    );
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.hero h1{
+
+    font-size:65px;
+
+    margin-bottom:15px;
+
+    text-shadow:
+    0 0 15px white,
+    0 0 25px #4fc3f7;
+
+    animation:fadeDown 1.5s;
+
+}
+
+.hero h3{
+
+    font-size:28px;
+
+    color:#9fdfff;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    max-width:700px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#dbeafe;
+
+    margin-bottom:35px;
+
+}
+
+.hero button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#4fc3f7;
+
+    color:#00111a;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:bold;
+
+}
+
+.hero button:hover{
+
+    transform:translateY(-4px);
+
+    background:white;
+
+    box-shadow:0 0 25px #4fc3f7;
+
+}
+
+/* =====================================
+   FLOATING ASTRONAUT
+===================================== */
+
+.astronaut{
+
+    font-size:70px;
+
+    margin-bottom:20px;
+
+    animation:floatAstronaut 3s ease-in-out infinite;
+
+}
+
+@keyframes floatAstronaut{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/* =====================================
+   STARS
+===================================== */
+
+.stars{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100%;
+
+    top:0;
+
+    left:0;
+
+    z-index:-2;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:4px;
+
+    height:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    animation:twinkle 2s infinite;
+
+}
+
+.s1{top:8%;left:12%;}
+.s2{top:20%;left:70%;animation-delay:1s;}
+.s3{top:30%;left:45%;animation-delay:.4s;}
+.s4{top:45%;left:85%;}
+.s5{top:60%;left:18%;animation-delay:1.5s;}
+.s6{top:78%;left:65%;}
+.s7{top:12%;left:92%;animation-delay:.8s;}
+.s8{top:72%;left:42%;animation-delay:1.2s;}
+.s9{top:50%;left:10%;animation-delay:.5s;}
+.s10{top:90%;left:80%;animation-delay:1.7s;}
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:.3;
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(2);
+
+    }
+
+    100%{
+
+        opacity:.3;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* =====================================
+   SHOOTING STAR
+===================================== */
+
+.shooting-star{
+
+    position:fixed;
+
+    width:140px;
+
+    height:3px;
+
+    background: linear-gradient(to right, white, transparent);
+
+    border-radius:70px;
+
+    top:10%;
+
+    left:-180px;
+
+    transform:rotate(-150deg);
+
+    animation:shoot 7s linear infinite;
+
+    z-index:-1;
+
+}
+
+@keyframes shoot{
+
+    0%{
+
+        left:-180px;
+
+        top:12%;
+
+        opacity:0;
+
+    }
+
+    10%{
+
+        opacity:1;
+
+    }
+
+    70%{
+
+        left:110%;
+
+        top:48%;
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        left:110%;
+
+        top:48%;
+
+        opacity:0;
+
+    }
+
+}
+
+/* =====================================
+   PLANETS
+===================================== */
+
+.planets{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.planets h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.planet-text{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:50px;
+
+    color:#dbeafe;
+
+    line-height:1.8;
+
+}
+
+.planet-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+}
+
+.planet-card{
+
+    width:240px;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.4s;
+
+}
+
+.planet-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 0 25px rgba(79,195,247,.5);
+
+}
+
+.planet{
+
+    font-size:80px;
+
+    margin-bottom:15px;
+
+    display:inline-block;
+
+    animation:planetFloat 4s ease-in-out infinite;
+
+    transition:.3s;
+
+    text-shadow:0 0 15px rgba(255,255,255,.7);
+
+}
+
+.planet-card:hover .planet{
+
+    transform:scale(1.2) rotate(10deg);
+
+}
+
+.planet-card h3{
+
+    margin-bottom:12px;
+
+    font-size:24px;
+
+}
+
+.planet-card p{
+
+    line-height:1.7;
+
+    color:#e5e7eb;
+
+}
+
+@keyframes planetFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================
+   HERO TITLE ANIMATION
+===================================== */
+
+@keyframes fadeDown{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================
+   SPACE FACTS
+===================================== */
+
+.facts{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.facts h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+.fact-text{
+
+    max-width:700px;
+
+    margin:0 auto 50px;
+
+    color:#dbeafe;
+
+    line-height:1.8;
+
+}
+
+.fact-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+}
+
+.fact-card{
+
+    width:250px;
+
+    padding:25px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.4s;
+
+}
+
+.fact-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px rgba(79,195,247,.5);
+
+}
+
+.fact-card h3{
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+.fact-card p{
+
+    line-height:1.7;
+
+    color:#e5e7eb;
+
+}
+
+
+/* =====================================
+   MISSION
+===================================== */
+
+.mission{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.mission h2{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+.mission p{
+
+    color:#dbeafe;
+
+    margin-bottom:30px;
+
+    line-height:1.7;
+
+}
+
+#missionForm{
+
+    max-width:450px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+#missionForm input,
+#missionForm select{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.2);
+
+}
+
+#missionForm input::placeholder{
+
+    color:#d1d5db;
+
+}
+
+/* Dropdown options */
+
+#missionForm select{
+
+    color:white;
+
+}
+
+#missionForm option{
+
+    color:black;
+
+}
+
+#missionForm button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:35px;
+
+    background:#4fc3f7;
+
+    color:#00111a;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#missionForm button:hover{
+
+    transform:scale(1.05);
+
+    background:white;
+
+    box-shadow:0 0 20px #4fc3f7;
+
+}
+
+#successMessage{
+
+    margin-top:25px;
+
+    font-size:22px;
+
+    color:#7CFC98;
+
+    font-weight:bold;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer{
+
+    margin-top:80px;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    background:rgba(255,255,255,.04);
+
+}
+
+footer h2{
+
+    margin-bottom:15px;
+
+    font-size:30px;
+
+}
+
+footer p{
+
+    color:#dbeafe;
+
+    margin-bottom:10px;
+
+}
+
+.footer-small{
+
+    font-size:14px;
+
+    opacity:.8;
+
+}
+
+
+/* =====================================
+   SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#07142d;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4fc3f7;
+
+    border-radius:20px;
+
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:25px;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+.hero h3{
+
+    font-size:22px;
+
+}
+
+.hero p{
+
+    font-size:17px;
+
+}
+
+.astronaut{
+
+    font-size:55px;
+
+}
+
+.hero button{
+
+    font-size:16px;
+
+}
+
+.planets h2,
+.facts h2,
+.mission h2{
+
+    font-size:34px;
+
+}
+
+.planet-card,
+.fact-card{
+
+    width:100%;
+
+    max-width:340px;
+
+}
+
+.planet{
+
+    font-size:70px;
+
+}
+
+footer h2{
+
+    font-size:24px;
+
+}
+
+}
+
+
+/* =====================================
+   EXTRA GLOW ANIMATION
+===================================== */
+
+.planet-card,
+.fact-card,
+#missionForm{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ==========================
+        Confetti
+========================== */
+
+.confetti{
+
+    position:fixed;
+
+    top:-20px;
+
+    width:10px;
+
+    height:10px;
+
+    z-index:999;
+
+    animation:fall linear forwards;
+
+}
+
+@keyframes fall{
+
+    0%{
+
+        transform:translateY(0) rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:translateY(110vh) rotate(720deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================
+        Sparkles
+========================== */
+
+.sparkles span{
+
+    position:fixed;
+
+    width:6px;
+
+    height:6px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:0 0 10px white;
+
+    animation:floatSparkle 8s linear infinite;
+
+    z-index:-1;
+
+}
+
+.sparkles span:nth-child(1){
+
+    left:15%;
+    animation-delay:0s;
+
+}
+
+.sparkles span:nth-child(2){
+
+    left:35%;
+    animation-delay:2s;
+
+}
+
+.sparkles span:nth-child(3){
+
+    left:55%;
+    animation-delay:4s;
+
+}
+
+.sparkles span:nth-child(4){
+
+    left:75%;
+    animation-delay:1s;
+
+}
+
+.sparkles span:nth-child(5){
+
+    left:90%;
+    animation-delay:3s;
+
+}
+
+@keyframes floatSparkle{
+
+    from{
+
+        top:100vh;
+
+        opacity:0;
+
+    }
+
+    to{
+
+        top:-10vh;
+
+        opacity:1;
+
+    }
+
+}
+
+/* ==========================
+      MOBILE RESPONSIVE
+========================== */
+
+@media (max-width: 480px) {
+
+    .hero {
+        padding: 20px 15px;
+        min-height: 100vh;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    .hero h3 {
+        font-size: 18px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.6;
+        max-width: 330px;
+    }
+
+    .astronaut {
+        font-size: 45px;
+    }
+
+    .hero button {
+        padding: 13px 25px;
+        font-size: 15px;
+    }
+
+    .planets,
+    .facts,
+    .mission {
+        padding: 60px 15px;
+    }
+
+    .planets h2,
+    .facts h2,
+    .mission h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .planet-text,
+    .fact-text {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 35px;
+    }
+
+    .planet-card,
+    .fact-card {
+        width: 100%;
+        max-width: 320px;
+        padding: 20px;
+    }
+
+    .planet {
+        font-size: 60px;
+    }
+
+    .planet-card h3,
+    .fact-card h3 {
+        font-size: 21px;
+    }
+
+    .planet-card p,
+    .fact-card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    #missionForm {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #missionForm input,
+    #missionForm select {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    #missionForm button {
+        font-size: 16px;
+    }
+
+    #successMessage {
+        font-size: 18px;
+    }
+
+    footer {
+        margin-top: 50px;
+        padding: 30px 15px;
+    }
+
+    footer h2 {
+        font-size: 21px;
+    }
+
+    footer p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+}
